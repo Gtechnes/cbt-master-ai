@@ -1,5 +1,14 @@
-# Admin Application Boundary
+# Admin
 
-Reserved for the future internal operations console. No web framework, UI component, route, authentication behavior, or product feature is present.
+Next.js application shell for the future internal operations console. It contains a static bootstrap page and layout only; there are no protected routes, integrations, or business workflows.
 
-Before implementation, document role boundaries, audit requirements, accessibility baseline, deployment model, and API dependency policy in an ADR and this README.
+## Commands
+
+```bash
+npm run dev:admin
+npm run build:admin
+npm run typecheck:admin
+npm run test:admin
+```
+
+The development server runs on `ADMIN_PORT` from `.env`, defaulting to `3001`.

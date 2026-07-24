@@ -1,6 +1,6 @@
 # Project Status
 
-**Status:** Engineering foundation complete; application delivery has not started.
+**Status:** Sprint 1 engineering foundation complete; framework shells are available and feature delivery has not started.
 
 ## In scope and complete
 
@@ -10,17 +10,18 @@
 - GitHub Actions validation and dependency-review workflows
 - VS Code workspace settings, tasks, and recommended extensions
 - Contributor, decision, security, and development-environment documentation
+- Flutter, NestJS, and Next.js application shells with build/test commands
 
 ## Explicitly out of scope
 
-- Mobile, backend, admin, API, database-schema, AI, authentication, or user-interface implementation
+- Authentication, business-domain APIs, database schema, AI behavior, and user-facing workflows
 - Infrastructure provisioning, deployment pipelines, and production secrets
 - Business-domain contracts and shared runtime code
 
 ## Next engineering milestones
 
-1. Confirm application architecture and create ADRs for the selected mobile, API, and deployment stacks.
-2. Scaffold one application at a time behind its documented boundary.
-3. Introduce database migrations, API contracts, tests, observability, and deployment automation with the implementation.
+1. Define domain boundaries and API contracts before introducing feature code.
+2. Introduce database migrations, observability, and deployment automation with the first implemented capability.
+3. Establish feature-level test strategy and release management after the initial vertical slice is approved.
 
 Changes to scope require an update to this file and, when architectural, an entry in [DECISIONS.md](DECISIONS.md).

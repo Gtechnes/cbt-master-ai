@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Added
 
 - Production-oriented monorepo foundation, repository standards, local services, CI, and contributor guidance.
+- Flutter, NestJS, and Next.js framework shells without product features.
 
 ## [0.1.0] - 2026-07-24
 

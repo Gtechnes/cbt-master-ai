@@ -2,16 +2,18 @@
   "name": "cbt-master-ai",
   "version": "0.1.0",
   "private": true,
-  "description": "Engineering foundation for the CBT Master AI monorepo.",
+  "description": "CBT Master AI Sprint 1 engineering foundation.",
   "license": "MIT",
   "packageManager": "npm@11.5.2",
   "engines": {
-    "node": ">=22.14.0",
+    "node": ">=22.14.0 <25",
     "npm": ">=11.0.0"
   },
-  "workspaces": [
-    "packages/*"
-  ],
+  "workspaces": ["apps/*", "packages/*"],
+  "overrides": {
+    "postcss": "8.5.23",
+    "sharp": "0.35.3"
+  },
   "scripts": {
     "prepare": "husky",
     "check": "run-s format:check lint",
@@ -19,17 +21,34 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "typecheck": "run-s typecheck:backend typecheck:admin",
+    "typecheck:backend": "npm --workspace @cbt-master-ai/backend run typecheck",
+    "typecheck:admin": "npm --workspace @cbt-master-ai/admin run typecheck",
+    "build": "run-s build:backend build:admin build:mobile",
+    "build:backend": "npm --workspace @cbt-master-ai/backend run build",
+    "build:admin": "npm --workspace @cbt-master-ai/admin run build",
+    "build:mobile": "npm --workspace @cbt-master-ai/mobile run build",
+    "test": "run-s test:backend test:admin test:mobile",
+    "test:backend": "npm --workspace @cbt-master-ai/backend run test",
+    "test:admin": "npm --workspace @cbt-master-ai/admin run test",
+    "test:mobile": "npm --workspace @cbt-master-ai/mobile run test",
+    "dev": "run-p dev:backend dev:admin",
+    "dev:backend": "npm --workspace @cbt-master-ai/backend run start:dev",
+    "dev:admin": "npm --workspace @cbt-master-ai/admin run dev",
+    "dev:mobile": "npm --workspace @cbt-master-ai/mobile run start",
+    "mobile:analyze": "npm --workspace @cbt-master-ai/mobile run analyze",
+    "mobile:format:check": "npm --workspace @cbt-master-ai/mobile run format:check",
     "commitlint": "commitlint --edit",
-    "dev": "npm run dev:services",
     "dev:services": "docker compose up -d",
     "dev:services:down": "docker compose down",
     "dev:services:logs": "docker compose logs --follow",
-    "ci": "npm run check"
+    "ci": "run-s check typecheck test"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",
     "@eslint/js": "^9.33.0",
+    "@types/node": "^24.3.0",
     "eslint": "^9.33.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-import-x": "^4.16.1",
@@ -37,6 +56,7 @@
     "lint-staged": "^16.1.2",
     "npm-run-all2": "^8.0.4",
     "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
     "typescript-eslint": "^8.39.0"
   }
 }

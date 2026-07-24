@@ -1,11 +1,11 @@
 # Applications
 
-`apps/` holds independently deployable products. It is intentionally source-free until the corresponding delivery milestone is approved. Applications may depend on packages, but applications must not import each other directly.
+`apps/` contains independently deployable application shells. Sprint 1 establishes their toolchains and runtime entry points only. Applications may consume shared packages, but they must not import one another directly.
 
-| Folder     | Reserved responsibility                               | Allowed now                                 |
-| ---------- | ----------------------------------------------------- | ------------------------------------------- |
-| `mobile/`  | Learner-facing mobile client                          | Documentation and approved scaffolding only |
-| `backend/` | Public API, background jobs, and integration adapters | Documentation and approved scaffolding only |
-| `admin/`   | Internal operations and content-management console    | Documentation and approved scaffolding only |
+| Folder | Stack | Responsibility | Sprint 1 boundary |
+| --- | --- | --- | --- |
+| `mobile/` | Flutter | Learner-facing mobile client | Bootstrap screen and test harness only |
+| `backend/` | NestJS | API and asynchronous-work boundary | Empty Nest application module only |
+| `admin/` | Next.js | Internal operations-console boundary | Bootstrap page only |
 
-When an application is approved, give it a local README, a manifest, ownership information, test and build commands, and a deployment boundary before adding feature code.
+Before adding a feature, define its API contract, data ownership, tests, observability expectations, and relevant ADRs.

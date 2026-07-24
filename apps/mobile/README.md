@@ -1,5 +1,16 @@
-# Mobile Application Boundary
+# Mobile
 
-Reserved for the future learner mobile client. No framework, source files, dependencies, or product behavior have been selected or added.
+Flutter application shell for the future learner client. It provides a minimal application bootstrap and widget-test harness only; no authentication, examination workflow, persistence, or domain behavior exists.
 
-Before implementation, record the selected platform, release strategy, offline policy, authentication boundary, telemetry policy, and testing approach in an ADR and this README.
+## Prerequisites
+
+Install Flutter stable and run `flutter doctor` before working in this application. Then run:
+
+```bash
+flutter pub get
+flutter analyze
+flutter test
+flutter run
+```
+
+The npm scripts exposed by the root package run these commands from this directory for consistent monorepo usage.

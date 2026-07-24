@@ -1,5 +1,14 @@
-# Backend Application Boundary
+# Backend
 
-Reserved for the future API, background jobs, and third-party integration adapters. No server framework, database schema, endpoint, migration, worker, or runtime dependency is present.
+NestJS application shell for the future API and asynchronous-work boundary. It contains an empty application module and runtime bootstrap only; no route, database, authentication, or business behavior exists.
 
-Before implementation, document the service topology, API versioning policy, identity boundary, database-migration ownership, error model, observability standards, and deployment contract in an ADR and this README.
+## Commands
+
+```bash
+npm run dev:backend
+npm run build:backend
+npm run typecheck:backend
+npm run test:backend
+```
+
+The service uses `API_PORT` from `.env`, defaulting to `3000`.

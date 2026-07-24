@@ -1,0 +1,12 @@
+{
+  "name": "@cbt-master-ai/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "flutter run",
+    "analyze": "flutter analyze",
+    "format:check": "dart format --output=none --set-exit-if-changed .",
+    "test": "flutter test",
+    "build": "flutter build apk --debug"
+  }
+}

@@ -8,6 +8,7 @@ This log records durable technical decisions. New records use the format below a
 | ADR-002 | Standardize local dependencies on Docker Compose. | Accepted | 2026-07-24 |
 | ADR-003 | Use Prettier, ESLint, Conventional Commits, and CI as baseline quality gates. | Accepted | 2026-07-24 |
 | ADR-004 | Defer all application-framework, data-model, and cloud-provider decisions. | Accepted | 2026-07-24 |
+| ADR-005 | Use Flutter, NestJS, and Next.js for the respective Sprint 1 application shells. | Accepted | 2026-07-24 |
 
 ## ADR template
 
