@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Local services: start",
+      "type": "npm",
+      "script": "dev:services",
+      "problemMatcher": []
+    },
+    {
+      "label": "Local services: stop",
+      "type": "npm",
+      "script": "dev:services:down",
+      "problemMatcher": []
+    },
+    {
+      "label": "Quality: check",
+      "type": "npm",
+      "script": "check",
+      "problemMatcher": []
+    },
+    {
+      "label": "Quality: format",
+      "type": "npm",
+      "script": "format",
+      "problemMatcher": []
+    }
+  ]
+}

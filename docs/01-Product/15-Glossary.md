@@ -1,0 +1,60 @@
+# 15-Glossary
+
+| Term                        | Definition                                                                                                                                                                   |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **A/B Testing**             | A method of comparing two variants (A and B) to determine which performs better based on a defined metric. Used in CBT Master AI for UI and feature experiments.             |
+| **API**                     | Application Programming Interface; a set of defined rules that allows different software applications to communicate with each other.                                        |
+| **ARR**                     | Annual Recurring Revenue; the total annualized subscription revenue from active subscribers.                                                                                 |
+| **ARPU**                    | Average Revenue Per User; total revenue divided by total number of users over a given period.                                                                                |
+| **ATT**                     | App Tracking Transparency; an iOS framework that requires apps to get user permission before tracking their activity across other companies' apps and websites.              |
+| **Authentication**          | The process of verifying the identity of a user, typically via email/password or social login.                                                                               |
+| **Backend**                 | The server-side portion of the application that handles data storage, business logic, and API serving. CBT Master AI's backend uses Node.js with Firebase services.          |
+| **BCrypt**                  | A password hashing function designed to be computationally expensive, used to securely store user passwords.                                                                 |
+| **CBT**                     | Computer-Based Testing; an examination format where candidates answer questions on a computer or mobile device rather than on paper.                                         |
+| **CI/CD**                   | Continuous Integration / Continuous Deployment; an automated pipeline for building, testing, and deploying application code.                                                 |
+| **CRM**                     | Customer Relationship Management; a system for managing interactions with current and potential users. CBT Master AI uses Firebase Auth and analytics as its CRM foundation. |
+| **CSV**                     | Comma-Separated Values; a file format used for bulk uploading question data to the admin panel.                                                                              |
+| **DaaS**                    | Data as a Service; a model where data is made available to users on demand.                                                                                                  |
+| **DAU**                     | Daily Active Users; the count of unique users who open the app on a given day.                                                                                               |
+| **DDU**                     | Downloaded Data Usage; the total data consumed by downloading question packs.                                                                                                |
+| **D1 Retention**            | The percentage of new users who return to the app on the day after their first install.                                                                                      |
+| **D30 Retention**           | The percentage of new users who return to the app on day 30 after their first install.                                                                                       |
+| **D90 Retention**           | The percentage of new users who return to the app on day 90 after their first install.                                                                                       |
+| **Deep Link**               | A URL that directs users to a specific screen or content within the app rather than the app's home screen.                                                                   |
+| **Dart**                    | The programming language used with Flutter to build CBT Master AI's cross-platform application.                                                                              |
+| **Diffusion of Innovation** | A theory describing how, why, and at what rate new ideas and technology spread through cultures. Relevant for adoption prediction.                                           |
+| **Exam Pack**               | A one-time purchase of a curated set of questions for a specific exam or subject.                                                                                            |
+| **Flutter**                 | Google's open-source UI toolkit for building natively compiled applications for mobile, web, and desktop from a single Dart codebase. CBT Master AI's development framework. |
+| **Frontend**                | The client-side portion of the application that users interact with directly. CBT Master AI's frontend is built in Flutter.                                                  |
+| **GTM**                     | Go-To-Market; the strategy and plan for launching the product to the target market.                                                                                          |
+| **HTTP**                    | Hypertext Transfer Protocol; the foundation of data communication on the World Wide Web. All CBT Master AI API calls use HTTPS.                                              |
+| **JAMB**                    | Joint Admissions and Matriculation Board; the Nigerian body that administers the Unified Tertiary Matriculation Examination (UTME).                                          |
+| **JWT**                     | JSON Web Token; a compact, URL-safe means of representing claims to be transferred between two parties, used for authentication in CBT Master AI.                            |
+| **KPI**                     | Key Performance Indicator; a measurable value that demonstrates how effectively a company is achieving key business objectives.                                              |
+| **MAU**                     | Monthly Active Users; the count of unique users who open the app at least once within a 30-day period.                                                                       |
+| **MVP**                     | Minimum Viable Product; the version of a product with just enough features to be usable by early customers who can then provide feedback for future development.             |
+| **NDPR**                    | Nigeria Data Protection Regulation; the primary data privacy and protection regulation in Nigeria, effective 2023.                                                           |
+| **NECO**                    | National Examinations Council; an examination body in Nigeria that conducts the Senior Secondary Certificate Examination (SSCE).                                             |
+| **NPS**                     | Net Promoter Score; a customer loyalty metric ranging from -100 to +100 that measures the likelihood of customers recommending a product or service.                         |
+| **OAuth 2.0**               | An authorization framework that enables applications to obtain limited access to user accounts on an HTTP service, used for Google Sign-In in CBT Master AI.                 |
+| **Offline-First**           | An application architecture where the app is designed to function primarily offline, with data synchronization when connectivity is available.                               |
+| **P95 / P99**               | The 95th / 99th percentile of a dataset; used to describe latency where 95% / 99% of requests are faster than the stated value.                                              |
+| **Play Store**              | Google Play Store; the official app store for Android devices.                                                                                                               |
+| **PM**                      | Project Manager / Product Manager; the role responsible for defining the product vision, roadmap, and requirements.                                                          |
+| **Post-UTME**               | A post-Unified Tertiary Matriculation Examination screening test conducted by individual universities as part of their admissions process.                                   |
+| **PRD**                     | Product Requirements Document; the comprehensive specification document defining a product's features, objectives, constraints, and success criteria.                        |
+| **QA**                      | Quality Assurance; the process of ensuring the application meets defined quality standards through testing and monitoring.                                                   |
+| **REST**                    | Representational State Transfer; an architectural style for designing networked applications, using HTTP requests to access and manipulate data.                             |
+| **SaaS**                    | Software as a Service; a software licensing and delivery model in which software is licensed on a subscription basis. CBT Master AI's premium model follows SaaS principles. |
+| **SME**                     | Subject Matter Expert; a person with deep knowledge of a particular subject area, used in CBT Master AI for content review and validation.                                   |
+| **SQLCipher**               | An open-source extension to SQLite that provides transparent 256-bit AES encryption of database files, used in CBT Master AI for local offline data storage.                 |
+| **SSCE**                    | Senior Secondary Certificate Examination; the examination administered by WAEC and NECO at the end of secondary school.                                                      |
+| **SS1–SS3**                 | Senior Secondary School levels 1 through 3; equivalent to grades 10–12 in the Nigerian educational system.                                                                   |
+| **TOTP**                    | Time-Based One-Time Password; a temporary passcode generated by an algorithm, used for two-factor authentication in the admin panel.                                         |
+| **UI**                      | User Interface; the visual and interactive elements of the application that users see and use.                                                                               |
+| **UX**                      | User Experience; the overall experience of a person using the application, including ease of use, efficiency, and satisfaction.                                              |
+| **UTME**                    | Unified Tertiary Matriculation Examination; the main examination administered by JAMB for university admission in Nigeria.                                                   |
+| **UTF-8**                   | Unicode Transformation Format-8; a character encoding standard used for text storage and transmission, used throughout CBT Master AI for all string data.                    |
+| **WAEC**                    | West African Examinations Council; an examination body that conducts the West African Senior School Certificate Examination (WASSCE) across West African countries.          |
+| **Xcode**                   | Apple's integrated development environment (IDE) for macOS, used for building and publishing iOS applications.                                                               |
+| **Yoruba / Hausa / Igbo**   | The three major indigenous languages of Nigeria; planned for localization support in CBT Master AI v2.0.                                                                     |

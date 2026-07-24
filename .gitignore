@@ -1,0 +1,47 @@
+# Dependencies and package-manager caches
+**/node_modules/
+.npm/
+.pnpm-store/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build, test, and tool output
+**/dist/
+**/build/
+**/.next/
+**/coverage/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+*.tsbuildinfo
+*.log
+.cache/
+
+# Local databases and service state
+*.db
+*.sqlite
+*.sqlite3
+
+# Infrastructure state
+**/.terraform/
+*.tfstate
+*.tfstate.*
+
+# IDE and operating-system files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/README.md
+.idea/
+.kilo/
+.DS_Store
+Thumbs.db

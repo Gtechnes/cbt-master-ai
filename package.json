@@ -1,0 +1,42 @@
+{
+  "name": "cbt-master-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Engineering foundation for the CBT Master AI monorepo.",
+  "license": "MIT",
+  "packageManager": "npm@11.5.2",
+  "engines": {
+    "node": ">=22.14.0",
+    "npm": ">=11.0.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "prepare": "husky",
+    "check": "run-s format:check lint",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "commitlint": "commitlint --edit",
+    "dev": "npm run dev:services",
+    "dev:services": "docker compose up -d",
+    "dev:services:down": "docker compose down",
+    "dev:services:logs": "docker compose logs --follow",
+    "ci": "npm run check"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.1",
+    "@commitlint/config-conventional": "^19.8.1",
+    "@eslint/js": "^9.33.0",
+    "eslint": "^9.33.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import-x": "^4.16.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.1.2",
+    "npm-run-all2": "^8.0.4",
+    "prettier": "^3.6.2",
+    "typescript-eslint": "^8.39.0"
+  }
+}

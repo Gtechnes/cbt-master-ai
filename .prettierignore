@@ -1,0 +1,6 @@
+node_modules
+.kilo
+.next
+.dart_tool
+build
+coverage
